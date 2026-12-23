@@ -1,3 +1,5 @@
+# Plain website: nothing to build. This command overrides any set in the Netlify dashboard.
 [build]
+  base = ""
   publish = "website"
-  command = ""
+  command = "echo Hikari website is ready"
